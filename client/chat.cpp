@@ -134,6 +134,8 @@ bool listenThread(SOCKET s, int timeout_ms) {
             std::cout << "Message from " << name << ": " << buf << '\n';
             free(buf);
         }   
+        
+        std::cout << "---\n";
     }
     if(messages == 0) {
         std::cout << "No messages received\n";
@@ -282,6 +284,8 @@ int main() {
 
         std::string choice;
         std::cin >> choice;
+
+        std::cout << "---\n";
 
         if (choice == "1") {
             if (!sendUserRecv(clientSocket)) running = false;
